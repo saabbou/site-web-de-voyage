@@ -1,0 +1,207 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.navbar {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    width: 100%;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1080px;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    padding: 20px;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.nav-item {
+    margin: 15px;
+}
+
+.main {
+    background-image: url(../front-end/les_images/voyage.png);
+    height: 300px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+}
+
+.main_top_items-wrapper {
+    max-width: 1080px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 20px;
+    margin-top: -35px;
+
+
+}
+
+.main_top_items::-webkit-scrollbar {
+    display: none;
+
+}
+
+.main_top_items {
+    overflow: hidden;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+}
+
+i {
+    font-size: 30px;
+
+}
+
+.fa-angle-right:hover,
+.fa-angle-left:hover {
+    cursor: pointer;
+}
+
+.image_1 {
+    background-image: url(../front-end/les_images/beach.png);
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+
+}
+
+.image_2 {
+    background-image: url(../front-end/les_images/bay.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.image_3 {
+    background-image: url(../front-end/les_images/caption.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+
+}
+
+.image_4 {
+    background-image: url(../front-end/les_images/iii.png);
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+
+}
+
+.image_5 {
+    background-image: url(../front-end/les_images/ll.png);
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+
+}
+
+.image_6 {
+    background-image: url(../front-end/les_images/mmm.png);
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+
+}
+
+.image_7 {
+    background-image: url(../front-end/les_images/rainbow-falls.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+
+}
+
+.image_8 {
+    background-image: url(../front-end/les_images/see.png);
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+
+}
+
+.image_9 {
+    background-image: url(../front-end/les_images/zzz.png);
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+
+}
+
+
+.main_top_items div {
+    flex: 0 0 200px;
+}
+
+
+
+
+
+
+
+
+
+
+@media (min-width: 1080px) {
+    .nav-container {
+        margin-left: calc((100% - 1080px)/2);
+
+    }
+
+    .main_top_items-wrapper {
+        margin-left: calc((100% - 1080px)/2);
+
+    }
+}
